@@ -12,19 +12,19 @@ When you fork a repo, you create a copy of a GitHub repo and named it something 
 
 ## Instructions
 
-Now you need to fetch the changes from the original repo. To do this run the command:
+Now you need to fetch the changes from the original repo. To do this run:
 
 `git fetch <remote-repo-url> <remote-branch-name>`
 
 This will copy the branch from the remote server to your local machine but will save it behind the scenes with the name FETCH_HEAD.
 
-Now you are going to apply your changes on top of the remotes changes. To do this run the command:
+Now you are going to apply your changes on top of the remotes changes. To do this run:
 
 `git rebase FETCH_HEAD`
 
 This will find the changes in your current branch and apply them on top of the changes in the remote’s branch. If there are any conflicts, for example you and the remote changed the same code, the rebase will stop and you can edit the file before continuing the rebase.
 
-Now that the rebase is done, you may want to verify that it all works. To do this run the command:
+Now that the rebase is done, you may want to verify that it all works. To do this run:
 
 `git log`
 
